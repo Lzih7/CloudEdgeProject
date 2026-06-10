@@ -1,0 +1,8 @@
+sanic>=23,<24
+websockets>=12,<14
+tortoise-orm>=0.20,<0.21
+aiosqlite>=0.17,<0.20
+cryptography
+# 客户端模拟/测试可能需要
+httpx>=0.24,<0.28
+aioconsole>=0.4,<2
